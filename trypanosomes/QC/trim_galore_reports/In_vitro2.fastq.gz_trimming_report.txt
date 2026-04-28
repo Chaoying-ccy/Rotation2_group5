@@ -1,0 +1,156 @@
+
+SUMMARISING RUN PARAMETERS
+==========================
+Input filename: /share/BioinfMSc/life4136_2526/rotation2/group5/raw_data/In_vitro2.fastq.gz
+Trimming mode: single-end
+Trim Galore version: 0.6.10
+Cutadapt version: 5.2
+Number of cores used for trimming: 1
+Quality Phred score cutoff: 30
+Quality encoding type selected: ASCII+33
+Adapter sequence: 'AGATCGGAAGAGC' (Illumina TruSeq, Sanger iPCR; user defined)
+Maximum trimming error rate: 0.1 (default)
+Minimum required adapter overlap (stringency): 1 bp
+Minimum required sequence length before a sequence gets removed: 20 bp
+Running FastQC on the data once trimming has completed
+Output file will be GZIP compressed
+
+
+This is cutadapt 5.2 with Python 3.10.19
+Command line parameters: -j 1 -e 0.1 -q 30 -O 1 -a AGATCGGAAGAGC /share/BioinfMSc/life4136_2526/rotation2/group5/raw_data/In_vitro2.fastq.gz
+Processing single-end reads on 1 core ...
+
+=== Summary ===
+
+Total reads processed:              52,938,089
+Reads with adapters:                19,027,257 (35.9%)
+Reads written (passing filters):    52,938,089 (100.0%)
+
+Total basepairs processed: 5,346,746,989 bp
+Quality-trimmed:             896,265,873 bp (16.8%)
+Total written (filtered):  4,383,035,255 bp (82.0%)
+
+=== Adapter 1 ===
+
+Sequence: AGATCGGAAGAGC; Type: regular 3'; Length: 13; Trimmed: 19027257 times
+
+Minimum overlap: 1
+No. of allowed errors:
+1-9 bp: 0; 10-13 bp: 1
+
+Bases preceding removed adapters:
+  A: 50.9%
+  C: 18.4%
+  G: 16.7%
+  T: 12.5%
+  none/other: 1.5%
+
+Overview of removed sequences
+length	count	expect	max.err	error counts
+1	13183971	13234522.2	0	13183971
+2	2847558	3308630.6	0	2847558
+3	696494	827157.6	0	696494
+4	248657	206789.4	0	248657
+5	85614	51697.4	0	85614
+6	176909	12924.3	0	176909
+7	63875	3231.1	0	63875
+8	128801	807.8	0	128801
+9	97424	201.9	0	95999 1425
+10	59781	50.5	1	56690 3091
+11	59857	12.6	1	57812 2045
+12	99488	3.2	1	97369 2119
+13	45752	0.8	1	44385 1367
+14	68286	0.8	1	66647 1639
+15	52040	0.8	1	50740 1300
+16	40098	0.8	1	38875 1223
+17	62544	0.8	1	60676 1868
+18	69414	0.8	1	67463 1951
+19	33731	0.8	1	32728 1003
+20	34667	0.8	1	33612 1055
+21	38833	0.8	1	37632 1201
+22	31470	0.8	1	30327 1143
+23	50030	0.8	1	48509 1521
+24	27578	0.8	1	26620 958
+25	37985	0.8	1	36774 1211
+26	22505	0.8	1	21538 967
+27	40130	0.8	1	38821 1309
+28	27405	0.8	1	26354 1051
+29	29901	0.8	1	28667 1234
+30	38589	0.8	1	37029 1560
+31	21099	0.8	1	20136 963
+32	26576	0.8	1	25573 1003
+33	14160	0.8	1	13533 627
+34	12938	0.8	1	11977 961
+35	26898	0.8	1	25514 1384
+36	21149	0.8	1	19565 1584
+37	23557	0.8	1	22006 1551
+38	22557	0.8	1	20183 2374
+39	35016	0.8	1	29812 5204
+40	21568	0.8	1	18737 2831
+41	53342	0.8	1	45474 7868
+42	28562	0.8	1	24756 3806
+43	20396	0.8	1	17552 2844
+44	11179	0.8	1	9367 1812
+45	19251	0.8	1	16174 3077
+46	21603	0.8	1	18796 2807
+47	4667	0.8	1	4112 555
+48	3669	0.8	1	3133 536
+49	5267	0.8	1	4787 480
+50	3437	0.8	1	3080 357
+51	4485	0.8	1	4098 387
+52	6529	0.8	1	5661 868
+53	9790	0.8	1	8242 1548
+54	1585	0.8	1	1345 240
+55	890	0.8	1	692 198
+56	2260	0.8	1	1989 271
+57	3091	0.8	1	2640 451
+58	3156	0.8	1	2471 685
+59	5297	0.8	1	4482 815
+60	2958	0.8	1	2377 581
+61	3852	0.8	1	2972 880
+62	3347	0.8	1	2406 941
+63	11270	0.8	1	8490 2780
+64	13793	0.8	1	10088 3705
+65	3037	0.8	1	2245 792
+66	2143	0.8	1	1513 630
+67	2387	0.8	1	1655 732
+68	3866	0.8	1	2620 1246
+69	8456	0.8	1	5374 3082
+70	26449	0.8	1	20405 6044
+71	8857	0.8	1	6711 2146
+72	2055	0.8	1	1460 595
+73	542	0.8	1	404 138
+74	93	0.8	1	59 34
+75	27	0.8	1	9 18
+76	33	0.8	1	6 27
+77	22	0.8	1	5 17
+78	16	0.8	1	5 11
+79	12	0.8	1	1 11
+80	14	0.8	1	0 14
+81	14	0.8	1	0 14
+82	21	0.8	1	1 20
+83	26	0.8	1	3 23
+84	9	0.8	1	0 9
+85	12	0.8	1	0 12
+86	16	0.8	1	0 16
+87	27	0.8	1	1 26
+88	12	0.8	1	0 12
+89	30	0.8	1	0 30
+90	24	0.8	1	1 23
+91	19	0.8	1	0 19
+92	18	0.8	1	0 18
+93	10	0.8	1	1 9
+94	14	0.8	1	2 12
+95	11	0.8	1	4 7
+96	20	0.8	1	1 19
+97	29	0.8	1	9 20
+98	39	0.8	1	9 30
+99	22	0.8	1	10 12
+100	76	0.8	1	35 41
+101	218	0.8	1	121 97
+
+RUN STATISTICS FOR INPUT FILE: /share/BioinfMSc/life4136_2526/rotation2/group5/raw_data/In_vitro2.fastq.gz
+=============================================
+52938089 sequences processed in total
+Sequences removed because they became shorter than the length cutoff of 20 bp:	2358085 (4.5%)
+

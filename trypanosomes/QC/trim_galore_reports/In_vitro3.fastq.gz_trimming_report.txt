@@ -1,0 +1,156 @@
+
+SUMMARISING RUN PARAMETERS
+==========================
+Input filename: /share/BioinfMSc/life4136_2526/rotation2/group5/raw_data/In_vitro3.fastq.gz
+Trimming mode: single-end
+Trim Galore version: 0.6.10
+Cutadapt version: 5.2
+Number of cores used for trimming: 1
+Quality Phred score cutoff: 30
+Quality encoding type selected: ASCII+33
+Adapter sequence: 'AGATCGGAAGAGC' (Illumina TruSeq, Sanger iPCR; user defined)
+Maximum trimming error rate: 0.1 (default)
+Minimum required adapter overlap (stringency): 1 bp
+Minimum required sequence length before a sequence gets removed: 20 bp
+Running FastQC on the data once trimming has completed
+Output file will be GZIP compressed
+
+
+This is cutadapt 5.2 with Python 3.10.19
+Command line parameters: -j 1 -e 0.1 -q 30 -O 1 -a AGATCGGAAGAGC /share/BioinfMSc/life4136_2526/rotation2/group5/raw_data/In_vitro3.fastq.gz
+Processing single-end reads on 1 core ...
+
+=== Summary ===
+
+Total reads processed:              41,953,339
+Reads with adapters:                16,210,575 (38.6%)
+Reads written (passing filters):    41,953,339 (100.0%)
+
+Total basepairs processed: 4,237,287,239 bp
+Quality-trimmed:             337,227,718 bp (8.0%)
+Total written (filtered):  3,822,254,231 bp (90.2%)
+
+=== Adapter 1 ===
+
+Sequence: AGATCGGAAGAGC; Type: regular 3'; Length: 13; Trimmed: 16210575 times
+
+Minimum overlap: 1
+No. of allowed errors:
+1-9 bp: 0; 10-13 bp: 1
+
+Bases preceding removed adapters:
+  A: 45.1%
+  C: 21.7%
+  G: 16.9%
+  T: 13.7%
+  none/other: 2.7%
+
+Overview of removed sequences
+length	count	expect	max.err	error counts
+1	10601545	10488334.8	0	10601545
+2	2317622	2622083.7	0	2317622
+3	665880	655520.9	0	665880
+4	208726	163880.2	0	208726
+5	142017	40970.1	0	142017
+6	167941	10242.5	0	167941
+7	77296	2560.6	0	77296
+8	106585	640.2	0	106585
+9	142847	160.0	0	141453 1394
+10	59347	40.0	1	56362 2985
+11	80102	10.0	1	77731 2371
+12	75066	2.5	1	73162 1904
+13	63859	0.6	1	61905 1954
+14	76527	0.6	1	74328 2199
+15	63454	0.6	1	61444 2010
+16	61931	0.6	1	59838 2093
+17	88805	0.6	1	86009 2796
+18	74857	0.6	1	72929 1928
+19	15400	0.6	1	14615 785
+20	45974	0.6	1	44390 1584
+21	49395	0.6	1	47803 1592
+22	30991	0.6	1	29828 1163
+23	44092	0.6	1	42428 1664
+24	37991	0.6	1	36559 1432
+25	42000	0.6	1	40481 1519
+26	30922	0.6	1	29760 1162
+27	36485	0.6	1	34957 1528
+28	33855	0.6	1	32515 1340
+29	37911	0.6	1	36431 1480
+30	36855	0.6	1	35548 1307
+31	16586	0.6	1	15710 876
+32	23925	0.6	1	22902 1023
+33	20458	0.6	1	19439 1019
+34	50898	0.6	1	48111 2787
+35	26881	0.6	1	25619 1262
+36	15365	0.6	1	14554 811
+37	8939	0.6	1	8401 538
+38	16718	0.6	1	15951 767
+39	14780	0.6	1	13714 1066
+40	29646	0.6	1	27037 2609
+41	51382	0.6	1	48491 2891
+42	8779	0.6	1	8005 774
+43	9861	0.6	1	9289 572
+44	5424	0.6	1	4302 1122
+45	41745	0.6	1	39269 2476
+46	23086	0.6	1	21827 1259
+47	5761	0.6	1	5260 501
+48	6601	0.6	1	6044 557
+49	9862	0.6	1	9270 592
+50	3979	0.6	1	3686 293
+51	6372	0.6	1	5826 546
+52	15149	0.6	1	14186 963
+53	12069	0.6	1	11196 873
+54	1610	0.6	1	1419 191
+55	3096	0.6	1	2882 214
+56	3978	0.6	1	3656 322
+57	5035	0.6	1	4593 442
+58	6586	0.6	1	5928 658
+59	14826	0.6	1	13908 918
+60	2257	0.6	1	1949 308
+61	4844	0.6	1	4414 430
+62	4166	0.6	1	3416 750
+63	20132	0.6	1	18398 1734
+64	12094	0.6	1	10815 1279
+65	2810	0.6	1	2360 450
+66	2672	0.6	1	2168 504
+67	3545	0.6	1	2958 587
+68	6680	0.6	1	5545 1135
+69	15242	0.6	1	11505 3737
+70	96667	0.6	1	88037 8630
+71	40390	0.6	1	36912 3478
+72	12422	0.6	1	10954 1468
+73	1674	0.6	1	1441 233
+74	535	0.6	1	467 68
+75	137	0.6	1	89 48
+76	115	0.6	1	90 25
+77	94	0.6	1	58 36
+78	69	0.6	1	44 25
+79	61	0.6	1	43 18
+80	47	0.6	1	26 21
+81	74	0.6	1	21 53
+82	160	0.6	1	24 136
+83	98	0.6	1	22 76
+84	55	0.6	1	24 31
+85	40	0.6	1	17 23
+86	43	0.6	1	18 25
+87	54	0.6	1	8 46
+88	27	0.6	1	4 23
+89	60	0.6	1	10 50
+90	40	0.6	1	18 22
+91	35	0.6	1	19 16
+92	33	0.6	1	15 18
+93	38	0.6	1	24 14
+94	65	0.6	1	39 26
+95	71	0.6	1	54 17
+96	137	0.6	1	97 40
+97	139	0.6	1	95 44
+98	244	0.6	1	188 56
+99	453	0.6	1	351 102
+100	1365	0.6	1	1221 144
+101	5016	0.6	1	4459 557
+
+RUN STATISTICS FOR INPUT FILE: /share/BioinfMSc/life4136_2526/rotation2/group5/raw_data/In_vitro3.fastq.gz
+=============================================
+41953339 sequences processed in total
+Sequences removed because they became shorter than the length cutoff of 20 bp:	1387377 (3.3%)
+

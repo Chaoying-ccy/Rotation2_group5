@@ -1,0 +1,155 @@
+
+SUMMARISING RUN PARAMETERS
+==========================
+Input filename: /share/BioinfMSc/life4136_2526/rotation2/group5/raw_data/Fat1.fastq.gz
+Trimming mode: single-end
+Trim Galore version: 0.6.10
+Cutadapt version: 5.2
+Number of cores used for trimming: 1
+Quality Phred score cutoff: 30
+Quality encoding type selected: ASCII+33
+Adapter sequence: 'AGATCGGAAGAGC' (Illumina TruSeq, Sanger iPCR; user defined)
+Maximum trimming error rate: 0.1 (default)
+Minimum required adapter overlap (stringency): 1 bp
+Minimum required sequence length before a sequence gets removed: 20 bp
+Running FastQC on the data once trimming has completed
+Output file will be GZIP compressed
+
+
+This is cutadapt 5.2 with Python 3.10.19
+Command line parameters: -j 1 -e 0.1 -q 30 -O 1 -a AGATCGGAAGAGC /share/BioinfMSc/life4136_2526/rotation2/group5/raw_data/Fat1.fastq.gz
+Processing single-end reads on 1 core ...
+
+=== Summary ===
+
+Total reads processed:              40,607,243
+Reads with adapters:                14,097,121 (34.7%)
+Reads written (passing filters):    40,607,243 (100.0%)
+
+Total basepairs processed: 4,060,724,300 bp
+Quality-trimmed:             121,789,204 bp (3.0%)
+Total written (filtered):  3,915,048,578 bp (96.4%)
+
+=== Adapter 1 ===
+
+Sequence: AGATCGGAAGAGC; Type: regular 3'; Length: 13; Trimmed: 14097121 times
+
+Minimum overlap: 1
+No. of allowed errors:
+1-9 bp: 0; 10-13 bp: 1
+
+Bases preceding removed adapters:
+  A: 30.3%
+  C: 32.3%
+  G: 21.5%
+  T: 16.0%
+  none/other: 0.0%
+
+Overview of removed sequences
+length	count	expect	max.err	error counts
+1	9160855	10151810.8	0	9160855
+2	3268551	2537952.7	0	3268551
+3	887293	634488.2	0	887293
+4	241851	158622.0	0	241851
+5	123539	39655.5	0	123539
+6	87682	9913.9	0	87682
+7	66825	2478.5	0	66825
+8	54583	619.6	0	54583
+9	49954	154.9	0	49048 906
+10	33915	38.7	1	32393 1522
+11	28505	9.7	1	27666 839
+12	25462	2.4	1	25166 296
+13	18643	0.6	1	18481 162
+14	16957	0.6	1	16826 131
+15	15485	0.6	1	15313 172
+16	14123	0.6	1	13979 144
+17	26	0.6	1	1 25
+18	41	0.6	1	0 41
+19	25	0.6	1	0 25
+20	38	0.6	1	0 38
+21	41	0.6	1	0 41
+22	36	0.6	1	0 36
+23	16	0.6	1	0 16
+24	53	0.6	1	0 53
+25	45	0.6	1	0 45
+26	34	0.6	1	1 33
+27	49	0.6	1	0 49
+28	37	0.6	1	1 36
+29	23	0.6	1	0 23
+30	35	0.6	1	1 34
+31	42	0.6	1	0 42
+32	28	0.6	1	0 28
+33	35	0.6	1	0 35
+34	50	0.6	1	0 50
+35	24	0.6	1	0 24
+36	58	0.6	1	0 58
+37	51	0.6	1	0 51
+38	33	0.6	1	0 33
+39	25	0.6	1	0 25
+40	46	0.6	1	0 46
+41	55	0.6	1	0 55
+42	37	0.6	1	0 37
+43	30	0.6	1	0 30
+44	29	0.6	1	1 28
+45	50	0.6	1	0 50
+46	31	0.6	1	0 31
+47	33	0.6	1	0 33
+48	33	0.6	1	0 33
+49	33	0.6	1	0 33
+50	29	0.6	1	0 29
+51	31	0.6	1	0 31
+52	45	0.6	1	0 45
+53	28	0.6	1	0 28
+54	29	0.6	1	1 28
+55	48	0.6	1	0 48
+56	40	0.6	1	0 40
+57	29	0.6	1	0 29
+58	28	0.6	1	0 28
+59	30	0.6	1	0 30
+60	42	0.6	1	0 42
+61	42	0.6	1	0 42
+62	36	0.6	1	0 36
+63	31	0.6	1	0 31
+64	40	0.6	1	0 40
+65	41	0.6	1	0 41
+66	29	0.6	1	0 29
+67	20	0.6	1	0 20
+68	18	0.6	1	0 18
+69	37	0.6	1	0 37
+70	40	0.6	1	0 40
+71	33	0.6	1	0 33
+72	27	0.6	1	0 27
+73	36	0.6	1	0 36
+74	25	0.6	1	0 25
+75	33	0.6	1	0 33
+76	38	0.6	1	0 38
+77	25	0.6	1	0 25
+78	39	0.6	1	0 39
+79	53	0.6	1	0 53
+80	39	0.6	1	0 39
+81	31	0.6	1	0 31
+82	33	0.6	1	0 33
+83	18	0.6	1	0 18
+84	33	0.6	1	0 33
+85	27	0.6	1	0 27
+86	40	0.6	1	0 40
+87	40	0.6	1	0 40
+88	16	0.6	1	0 16
+89	25	0.6	1	0 25
+90	30	0.6	1	0 30
+91	47	0.6	1	0 47
+92	36	0.6	1	0 36
+93	23	0.6	1	0 23
+94	19	0.6	1	0 19
+95	52	0.6	1	0 52
+96	26	0.6	1	0 26
+97	78	0.6	1	0 78
+98	12	0.6	1	0 12
+99	12	0.6	1	0 12
+100	17	0.6	1	0 17
+
+RUN STATISTICS FOR INPUT FILE: /share/BioinfMSc/life4136_2526/rotation2/group5/raw_data/Fat1.fastq.gz
+=============================================
+40607243 sequences processed in total
+Sequences removed because they became shorter than the length cutoff of 20 bp:	163014 (0.4%)
+
